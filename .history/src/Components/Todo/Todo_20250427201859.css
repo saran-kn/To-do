@@ -1,0 +1,36 @@
+
+
+.todo-main-container{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    .todo-container{
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+        width: clamp(200px,50vw,700px);
+        background-color: gray;
+        text-align: center;
+        .todo-input-main-container{
+            display: flex;
+            flex-direction: column;
+            row-gap: 10px;
+            .todo-input-container{
+                display: flex;
+                flex-direction: column;
+                row-gap: 10px;
+                .todo-input-box{
+                    background-color: #fff;
+                    display: flex;
+                    align-items: center;
+                    input{
+                        border: 1px solid var(--todo-gray);
+                        width: 100%;
+                        font
+                        padding: 5px;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,12 @@
+
+
+.todo-main-container{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    .todo-container{
+        display: flex;
+        flex-direction: column;
+        row-gap: 10px;
+    }
+}

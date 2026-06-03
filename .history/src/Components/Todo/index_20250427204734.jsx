@@ -1,0 +1,40 @@
+import Button from "../ReusableComponents/Button";
+import "./Todo.css"
+import noTask from "../Assets/noTask.jpg"
+
+const Todo = () => {
+  const [task,set]
+  return (
+    <div className="todo-main-container">
+      <div className="todo-container">
+        <div className="todo-input-main-container">
+          <span className="todo-header">TodoInput</span>
+          <div className="todo-input-container">
+            <div className="todo-input-box">
+              <box-icon name="menu" color="#405df8" size="md" />
+              <input type="text" placeholder="New-Todo" />
+            </div>
+            <Button buttonName="Add New Task" className="primary" />
+          </div>
+        </div>
+        <div className="todo-list-container">
+            <span className="todo-header">TodoList</span>
+            <div className="todo-tab-buttons">
+            <Button className="secondary" buttonName="All"/>
+            <Button className="secondary" buttonName="Done"/>
+            <Button className="secondary" buttonName="Todo"/>
+            </div>
+            <div className="todo-tab-list">
+                <img src={noTask} alt="no task found"/>
+            </div>
+        </div>
+        <div className="todo-delete-buttons">
+            <Button className="delete" buttonName="Delete Done Task"/>
+            <Button className="delete" buttonName="Delete All Task"/>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Todo;

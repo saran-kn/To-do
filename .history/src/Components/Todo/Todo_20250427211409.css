@@ -1,0 +1,79 @@
+
+
+.todo-main-container{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    height: 90vh;
+    .todo-header{
+        font-size: 28px;
+        font-weight: 600;
+    }
+    .todo-container{
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+        width: clamp(200px,50vw,700px);
+        text-align: center;
+        .todo-input-main-container{
+            display: flex;
+            flex-direction: column;
+            row-gap: 10px;
+            .todo-input-container{
+                display: flex;
+                flex-direction: column;
+                row-gap: 10px;
+                border: 2px solid var(--todo-gray);
+                padding: 10px;
+                border-radius: 5px;
+                .todo-input-box{
+                    background-color: #fff;
+                    display: flex;
+                    align-items: center;
+                    border: 1px solid var(--todo-gray);
+                    border-radius: 5px;
+                    input{
+                        border: none;
+                        outline: none;
+                        width: 100%;
+                        font-size: 16px;
+                      
+                    }
+                }
+            }
+        }
+        .todo-list-container{
+            display: flex;
+            flex-direction: column;
+            row-gap: 10px;
+            flex: 1;
+            .todo-tab-buttons{
+                display: flex;
+                align-items: center;
+                column-gap: 10px;
+                Button{
+                    flex: 1;
+                }
+            }
+            .task-container{
+                display: flex;
+                flex: 1;
+                justify-content: space-between;
+                span{
+                    fle;
+                }
+                .task-icons{
+                    flex: 1;
+                }
+            }
+        }
+        .todo-delete-buttons{
+            display: flex;
+            align-items: center;
+            column-gap: 10px;
+            Button{
+                flex: 1;
+            }
+        }
+    }
+}

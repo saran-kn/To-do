@@ -1,0 +1,22 @@
+import { ACTION } from "./ActionType"
+
+export const setTaskCreator=(data)=>{
+        return{
+            type:ACTION.SET_TASK,
+            payload:data
+        }
+}
+
+export const editTaskCreator=(data)=>{
+    return {
+        type:ACTION.EDIT_TASK,
+        payload:data
+    }
+}
+
+export const completedTaskCreator=(data)=>{
+    return {
+        type:ACTION.COMPLETED_TASK,
+        payload:data
+    }
+}

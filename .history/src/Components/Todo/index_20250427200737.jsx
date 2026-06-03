@@ -1,0 +1,34 @@
+import Button from "../ReusableComponents/Button"
+
+
+
+
+const Todo=()=>{
+
+return <div className="todo-main-container">
+    <div className="todo-container">
+        <div className="todo-input-main-container">
+            <span className="todo-header">TodoInput</span>
+            <div className="todo-input-container">
+             <div className="todo-input-box">
+             <box-icon name='menu' color='#405df8' size="md"/>
+             <input type="text" placeholder="New-Todo"/>
+             </div>
+             <Button buttonName="Add New Task" className="primary"/>
+            </div>
+        </div>
+        <div className="todo-list-container">
+
+        </div>
+        <div className="todo-delete-buttons">
+
+        </div>
+
+    </div>
+
+</div>
+
+    
+}
+
+export default Todo
